@@ -1,0 +1,17 @@
+@model List<ICEWAVE.Models.User>
+
+<h1>Usuários</h1>
+
+@foreach(var user in Model)
+{
+    <div>
+
+        <p>@user.Nome</p>
+
+        <p>@user.Email</p>
+
+        <hr />
+
+    </div>
+}
+
